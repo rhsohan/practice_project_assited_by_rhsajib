@@ -1,0 +1,7 @@
+<h2>Welcome to City App</h2>
+<p>Hello {{ user.username }}!</p>
+{% comment %} <a href="{% url 'authentication:logout' %}">Logout</a> {% endcomment %}
+<form method="post" action="{% url 'authentication:logout' %}">
+    {% csrf_token %}
+    <button type="submit">Logout</button>
+</form>

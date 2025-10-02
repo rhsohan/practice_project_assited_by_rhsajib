@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cities List</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        ul { list-style-type: none; padding: 0; }
+        li { margin: 8px 0; }
+        a { text-decoration: none; color: blue; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+<h1>All Cities</h1>
+<p>Click a city to see its details:</p>
+
+<ul>
+    {% for city_name, city_info in cities.items %}
+        <li>
+            {{ forloop.counter }}.
+            <a href="{% url 'app1:city_detail' city_name %}">
+                {{ city_name|capfirst }}
+            </a>
+        </li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>

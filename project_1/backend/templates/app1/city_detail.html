@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ city_name }} Details</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .container { max-width: 400px; margin: auto; padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+        h1 { text-align: center; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>{{ city_name }}</h1>
+    <p><strong>Country:</strong> {{ city_info.country }}</p>
+    <p><strong>Population:</strong> {{ city_info.population }}</p>
+    <p><strong>Area (km²):</strong> {{ city_info.area_km2 }}</p>
+    <p><strong>Description:</strong> {{ city_info.description }}</p>
+
+    <p><a href="{% url 'app1:city_list' %}">⬅ Back to City List</a></p>
+</div>
+
+</body>
+</html>
